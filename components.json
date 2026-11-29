@@ -41226,7 +41226,7 @@
     "parent": null
   },
   {
-    "name": "Shadcn Blocks - 2866+ Free & Premium Blocks for Shadcn UI, Shadcn Blocks - 2866+ Free & Premium Blocks for Shadcn UI, Shadcn Blocks - 2866+ Free & Premium Blocks for Shadcn UI, Shadcn Blocks - 2866+ Free & Premium Blocks for Shadcn UI",
+    "name": "Shadcn Blocks - 3503+ Free & Premium Blocks for Shadcn UI, Shadcn Blocks - 3503+ Free & Premium Blocks for Shadcn UI, Shadcn Blocks - 3503+ Free & Premium Blocks for Shadcn UI, Shadcn Blocks - 3503+ Free & Premium Blocks for Shadcn UI, Shadcn Blocks - 3503+ Free & Premium Blocks for Shadcn UI",
     "link": "https://www.shadcnblocks.com/blocks",
     "category": "Other",
     "parent": null
@@ -41924,6 +41924,48 @@
   {
     "name": "Shadcn Store Locator Blocks",
     "link": "https://www.shadcnblocks.com/blocks/store-locator",
+    "category": "Other",
+    "parent": null
+  },
+  {
+    "name": "Shadcn Audio Player Blocks",
+    "link": "https://www.shadcnblocks.com/blocks/audio-player",
+    "category": "Other",
+    "parent": null
+  },
+  {
+    "name": "Shadcn Book A Call Blocks",
+    "link": "https://www.shadcnblocks.com/blocks/book-a-call",
+    "category": "Other",
+    "parent": null
+  },
+  {
+    "name": "Shadcn Contribution Graph Blocks",
+    "link": "https://www.shadcnblocks.com/blocks/contribution-graph",
+    "category": "Other",
+    "parent": null
+  },
+  {
+    "name": "Shadcn Countdown Blocks",
+    "link": "https://www.shadcnblocks.com/blocks/countdown",
+    "category": "Other",
+    "parent": null
+  },
+  {
+    "name": "Shadcn Maps Blocks",
+    "link": "https://www.shadcnblocks.com/blocks/maps",
+    "category": "Other",
+    "parent": null
+  },
+  {
+    "name": "Shadcn Survey Blocks",
+    "link": "https://www.shadcnblocks.com/blocks/survey",
+    "category": "Other",
+    "parent": null
+  },
+  {
+    "name": "Shadcn Uptime Blocks",
+    "link": "https://www.shadcnblocks.com/blocks/uptime",
     "category": "Other",
     "parent": null
   }
