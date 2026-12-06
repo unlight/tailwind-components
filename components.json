@@ -972,7 +972,7 @@
     "parent": null
   },
   {
-    "name": "Accordion Default accordion, Accordion Separated cards, Accordion Always open, Accordion Color options, Accordion Flush accordion, Accordion Arrow style, Accordion Nesting accordions, Accordion JavaScript behaviour, Accordion Default accordion, Accordion Separated cards, Accordion Always open, Accordion Color options, Accordion Flush accordion, Accordion Arrow style, Accordion Nesting accordions, Accordion JavaScript behaviour",
+    "name": "Accordion Default accordion, Accordion Separated cards, Accordion Always open, Accordion Color options, Accordion Flush accordion, Accordion Arrow style, Accordion Nesting accordions, Accordion UI SDK integration, Accordion JavaScript behaviour, Accordion Default accordion, Accordion Separated cards, Accordion Always open, Accordion Color options, Accordion Flush accordion, Accordion Arrow style, Accordion Nesting accordions, Accordion UI SDK integration, Accordion JavaScript behaviour",
     "link": "https://flowbite.com/docs/components/accordion/",
     "category": "Accordion",
     "parent": null
@@ -1158,13 +1158,13 @@
     "parent": null
   },
   {
-    "name": "Alerts Default alert, Alerts Alerts with icon, Alerts Bordered alerts, Alerts Alerts with list, Alerts Dismissing, Alerts Border accent, Alerts Additional content, Alerts Announcement alerts, Alerts JavaScript behaviour",
+    "name": "Alerts Default alert, Alerts Alerts with icon, Alerts Bordered alerts, Alerts Alerts with list, Alerts Dismissing, Alerts Border accent, Alerts Additional content, Alerts Announcement alerts, Alerts UI SDK integration, Alerts JavaScript behaviour",
     "link": "https://flowbite.com/docs/components/alerts/",
     "category": "Alert/Notification",
     "parent": null
   },
   {
-    "name": "Badge Default badges, Badge Bordered badges, Badge Large badges, Badge Large bordered badges, Badge Pill badges, Badge Pill bordered badges, Badge Badges as links, Badge Badges with icon, Badge Large badges with icon, Badge Badges with only icon, Badge Large badges with only icon, Badge Badges with dot, Badge Badges with SVG loader, Badge Dismissible badges (chips), Badge Button with badge",
+    "name": "Badge Default badges, Badge Bordered badges, Badge Large badges, Badge Large bordered badges, Badge Pill badges, Badge Pill bordered badges, Badge Badges as links, Badge Badges with icon, Badge Large badges with icon, Badge Badges with only icon, Badge Large badges with only icon, Badge Badges with dot, Badge Badges with SVG loader, Badge Dismissible badges (chips), Badge Button with badge, Badge UI SDK integration",
     "link": "https://flowbite.com/docs/components/badge/",
     "category": "Badge",
     "parent": null
@@ -2244,7 +2244,7 @@
     "parent": null
   },
   {
-    "name": "Indicators Default indicator, Indicators Legend indicator, Indicators Indicator count, Indicators Indicator position",
+    "name": "Indicators Default indicator, Indicators Legend indicator, Indicators Indicator count, Indicators Indicator position, Indicators UI SDK integration",
     "link": "https://flowbite.com/docs/components/indicators/",
     "category": "Other",
     "parent": null
@@ -2448,7 +2448,7 @@
     "parent": null
   },
   {
-    "name": "Breadcrumb Default breadcrumb, Breadcrumb Solid background, Breadcrumb Header breadcrumb, Breadcrumb Breadcrumb with dropdown, Breadcrumb Breadcrumb with button, Breadcrumb Breadcrumb with navigation",
+    "name": "Breadcrumb Default breadcrumb, Breadcrumb Solid background, Breadcrumb Header breadcrumb, Breadcrumb Breadcrumb with dropdown, Breadcrumb Breadcrumb with button, Breadcrumb Breadcrumb with navigation, Breadcrumb UI SDK integration",
     "link": "https://flowbite.com/docs/components/breadcrumb/",
     "category": "Breadcrumb",
     "parent": null
@@ -2784,7 +2784,7 @@
     "parent": null
   },
   {
-    "name": "Buttons Default button, Buttons Button pills, Buttons Gradient monochrome, Buttons Gradient duotone, Buttons Gradient outline, Buttons Colored shadows, Buttons Social buttons, Buttons Payment buttons, Buttons Outline buttons, Buttons Button sizes, Buttons Outline button sizes, Buttons Button sizes with icon, Buttons Buttons with icon, Buttons Button with label, Buttons Icon buttons, Buttons Loader, Buttons Disabled",
+    "name": "Buttons Default button, Buttons Button pills, Buttons Gradient monochrome, Buttons Gradient duotone, Buttons Gradient outline, Buttons Colored shadows, Buttons Social buttons, Buttons Payment buttons, Buttons Outline buttons, Buttons Button sizes, Buttons Outline button sizes, Buttons Button sizes with icon, Buttons Buttons with icon, Buttons Button with label, Buttons Icon buttons, Buttons Loader, Buttons Disabled, Buttons UI SDK integration",
     "link": "https://flowbite.com/docs/components/buttons/",
     "category": "Button",
     "parent": null
@@ -7740,13 +7740,13 @@
     "parent": null
   },
   {
-    "name": "Carousel Default slider, Carousel Controls, Carousel Indicators, Carousel Animation, Carousel JavaScript behaviour",
+    "name": "Carousel Default slider, Carousel Controls, Carousel Indicators, Carousel Animation, Carousel UI SDK integration, Carousel JavaScript behaviour",
     "link": "https://flowbite.com/docs/components/carousel/",
     "category": "Slider/Carousel",
     "parent": null
   },
   {
-    "name": "Gallery Default gallery, Gallery Masonry grid, Gallery Featured image, Gallery Quad gallery",
+    "name": "Gallery Default gallery, Gallery Masonry grid, Gallery Featured image, Gallery Quad gallery, Gallery UI SDK integration",
     "link": "https://flowbite.com/docs/components/gallery/",
     "category": "Other",
     "parent": null
@@ -8688,7 +8688,7 @@
     "parent": null
   },
   {
-    "name": "Banner Default sticky banner, Banner Bottom banner position, Banner Marketing CTA banner, Banner Integration is the key, Banner More examples",
+    "name": "Banner Default sticky banner, Banner Bottom banner position, Banner Marketing CTA banner, Banner Integration is the key, Banner UI SDK integration, Banner More examples",
     "link": "https://flowbite.com/docs/components/banner/",
     "category": "Other",
     "parent": null
@@ -9804,7 +9804,7 @@
     "parent": null
   },
   {
-    "name": "Drawer Default drawer, Drawer Drawer navigation, Drawer Form elements, Drawer Placement, Drawer Body scrolling, Drawer Backdrop, Drawer Swipeable edge, Drawer More examples, Drawer JavaScript behaviour",
+    "name": "Drawer Default drawer, Drawer Drawer navigation, Drawer Form elements, Drawer Placement, Drawer Body scrolling, Drawer Backdrop, Drawer Swipeable edge, Drawer More examples, Drawer UI SDK integration, Drawer JavaScript behaviour",
     "link": "https://flowbite.com/docs/components/drawer/",
     "category": "Sidebar",
     "parent": null
@@ -11196,7 +11196,7 @@
     "parent": null
   },
   {
-    "name": "Footer Default footer, Footer Footer with logo, Footer Social media icons, Footer Resources, Footer Follow us, Footer Legal, Footer Sitemap links, Footer Company, Footer Help center, Footer Legal, Footer Download, Footer Sticky footer, Footer More examples",
+    "name": "Footer Default footer, Footer Footer with logo, Footer Social media icons, Footer Resources, Footer Follow us, Footer Legal, Footer Sitemap links, Footer Company, Footer Help center, Footer Legal, Footer Download, Footer Sticky footer, Footer UI SDK integration, Footer More examples",
     "link": "https://flowbite.com/docs/components/footer/",
     "category": "Footer",
     "parent": null
@@ -15864,7 +15864,7 @@
     "parent": null
   },
   {
-    "name": "Device Mockups Default mockup, Device Mockups iPhone 12 mockup (iOS), Device Mockups Google Pixel (Android), Device Mockups Laptop mockup, Device Mockups Desktop mockup, Device Mockups Smartwatch mockup, Device Mockups Mockup colors",
+    "name": "Device Mockups Default mockup, Device Mockups iPhone 12 mockup (iOS), Device Mockups Google Pixel (Android), Device Mockups Laptop mockup, Device Mockups Desktop mockup, Device Mockups Smartwatch mockup, Device Mockups Mockup colors, Device Mockups UI SDK integration",
     "link": "https://flowbite.com/docs/components/device-mockups/",
     "category": "Other",
     "parent": null
@@ -27456,55 +27456,55 @@
     "parent": null
   },
   {
-    "name": "Headings Default heading, Headings Second-level heading, Headings Payments tool for companies, Headings Highlighted heading, Headings Heading mark, Headings Heading gradient, Headings Heading underline, Headings Team management, Headings Secondary text, Headings Sizes, Headings Heading 2",
+    "name": "Headings Default heading, Headings Second-level heading, Headings Payments tool for companies, Headings Highlighted heading, Headings Heading mark, Headings Heading gradient, Headings Heading underline, Headings Team management, Headings Secondary text, Headings Sizes, Headings Heading 2, Headings UI SDK integration",
     "link": "https://flowbite.com/docs/typography/headings/",
     "category": "Other",
     "parent": null
   },
   {
-    "name": "Stepper Default stepper, Stepper Progress stepper, Stepper Detailed stepper, Stepper Vertical stepper, Stepper Breadcrumb stepper, Stepper Timeline stepper, Stepper Stepper with form",
+    "name": "Stepper Default stepper, Stepper Progress stepper, Stepper Detailed stepper, Stepper Vertical stepper, Stepper Breadcrumb stepper, Stepper Timeline stepper, Stepper Stepper with form, Stepper UI SDK integration",
     "link": "https://flowbite.com/docs/components/stepper/",
     "category": "Step",
     "parent": null
   },
   {
-    "name": "Clipboard Default copy to clipboard, Clipboard Copy source code block, Clipboard Create a role with read only in-line policies, Clipboard JavaScript behaviour",
+    "name": "Clipboard Default copy to clipboard, Clipboard Copy source code block, Clipboard Create a role with read only in-line policies, Clipboard UI SDK integration, Clipboard JavaScript behaviour",
     "link": "https://flowbite.com/docs/components/clipboard/",
     "category": "Other",
     "parent": null
   },
   {
-    "name": "List Group Default list group, List Group List group with links, List Group List group with icons, List Group Features list group",
+    "name": "List Group Default list group, List Group List group with links, List Group List group with icons, List Group Features list group, List Group UI SDK integration",
     "link": "https://flowbite.com/docs/components/list-group/",
     "category": "List",
     "parent": null
   },
   {
-    "name": "Sidebar Default sidebar, Sidebar Multi-level menu, Sidebar Content separator, Sidebar Logo branding, Sidebar Off-canvas sidebar, Sidebar More examples, Sidebar Dashboard Layout",
+    "name": "Sidebar Default sidebar, Sidebar Multi-level menu, Sidebar Content separator, Sidebar Logo branding, Sidebar Off-canvas sidebar, Sidebar UI SDK integration, Sidebar More examples, Sidebar Dashboard Layout",
     "link": "https://flowbite.com/docs/components/sidebar/",
     "category": "Sidebar",
     "parent": null
   },
   {
-    "name": "Speed Dial Default speed dial, Speed Dial Square speed dial, Speed Dial Alternative menu, Speed Dial Positioning, Speed Dial Alignment, Speed Dial Triggering, Speed Dial JavaScript behaviour",
+    "name": "Speed Dial Default speed dial, Speed Dial Square speed dial, Speed Dial Alternative menu, Speed Dial Positioning, Speed Dial Alignment, Speed Dial Triggering, Speed Dial UI SDK integration, Speed Dial JavaScript behaviour",
     "link": "https://flowbite.com/docs/components/speed-dial/",
     "category": "Other",
     "parent": null
   },
   {
-    "name": "Spinner Default spinner, Spinner Colors, Spinner Sizes, Spinner Alignment, Spinner Progress spinner, Spinner Converting your image:, Spinner Accessibillity",
+    "name": "Spinner Default spinner, Spinner Colors, Spinner Sizes, Spinner Alignment, Spinner Progress spinner, Spinner Converting your image:, Spinner UI SDK integration, Spinner Accessibillity",
     "link": "https://flowbite.com/docs/components/spinner/",
     "category": "Loading/Spinner",
     "parent": null
   },
   {
-    "name": "Number Input Default number input, Number Input ZIP code input, Number Input Phone number, Number Input Counter input, Number Input Currency input, Number Input Pin code input, Number Input Convert currency, Number Input Min and max values, Number Input JavaScript behaviour",
+    "name": "Number Input Default number input, Number Input ZIP code input, Number Input Phone number, Number Input Counter input, Number Input Currency input, Number Input Pin code input, Number Input Convert currency, Number Input Min and max values, Number Input JavaScript behaviour, Number Input UI SDK integration",
     "link": "https://flowbite.com/docs/forms/number-input/",
     "category": "Form",
     "parent": null
   },
   {
-    "name": "Links Default link, Links Paragraph, Links Icon link, Links CTA link, Links Image link",
+    "name": "Links Default link, Links Paragraph, Links Icon link, Links CTA link, Links Image link, Links UI SDK integration",
     "link": "https://flowbite.com/docs/typography/links/",
     "category": "Other",
     "parent": null
@@ -27516,91 +27516,91 @@
     "parent": null
   },
   {
-    "name": "Jumbotron Default jumbotron, Jumbotron Background image, Jumbotron Featured video, Jumbotron Gradient background, Jumbotron Start with Flowbite Design System, Jumbotron Best react libraries around the web, Jumbotron More examples",
+    "name": "Jumbotron Default jumbotron, Jumbotron Background image, Jumbotron Featured video, Jumbotron Gradient background, Jumbotron Start with Flowbite Design System, Jumbotron Best react libraries around the web, Jumbotron UI SDK integration, Jumbotron More examples",
     "link": "https://flowbite.com/docs/components/jumbotron/",
     "category": "Other",
     "parent": null
   },
   {
-    "name": "Images Default image, Images Image caption, Images Rounded corners, Images Image shadow, Images Retina-ready, Images Image effects, Images Alignment, Images Sizes",
+    "name": "Images Default image, Images Image caption, Images Rounded corners, Images Image shadow, Images Retina-ready, Images Image effects, Images Alignment, Images Sizes, Images UI SDK integration",
     "link": "https://flowbite.com/docs/typography/images/",
     "category": "Other",
     "parent": null
   },
   {
-    "name": "Range Min and max, Range Sizes, Range Labels",
+    "name": "Range Min and max, Range Sizes, Range Labels, Range UI SDK integration",
     "link": "https://flowbite.com/docs/forms/range/",
     "category": "Other",
     "parent": null
   },
   {
-    "name": "Mega Menu Default mega menu, Mega Menu Mega menu with icons, Mega Menu Full width with CTA, Mega Menu Our brands, Mega Menu Full width with image, Mega Menu More examples",
+    "name": "Mega Menu Default mega menu, Mega Menu Mega menu with icons, Mega Menu Full width with CTA, Mega Menu Our brands, Mega Menu Full width with image, Mega Menu UI SDK integration, Mega Menu More examples",
     "link": "https://flowbite.com/docs/components/mega-menu/",
     "category": "Other",
     "parent": null
   },
   {
-    "name": "Popover Default popover, Popover User profile, Popover Company profile, Popover Image popover, Popover Description popover, Popover Progress popover, Popover Password strength, Popover Placement, Popover Triggering, Popover Offset, Popover Animation, Popover Disable arrow, Popover JavaScript behaviour",
+    "name": "Popover Default popover, Popover User profile, Popover Company profile, Popover Image popover, Popover Description popover, Popover Progress popover, Popover Password strength, Popover Placement, Popover Triggering, Popover Offset, Popover Animation, Popover Disable arrow, Popover UI SDK integration, Popover JavaScript behaviour",
     "link": "https://flowbite.com/docs/components/popover/",
     "category": "Dropdown",
     "parent": null
   },
   {
-    "name": "Tables Default table, Tables Highlight, Tables Table layout, Tables Table styles, Tables Overflow scrolling, Tables Table filter, Tables Table with users, Tables Table with products, Tables Table colors, Tables More examples",
+    "name": "Tables Default table, Tables Highlight, Tables Table layout, Tables Table styles, Tables Overflow scrolling, Tables Table filter, Tables Table with users, Tables Table with products, Tables Table colors, Tables UI SDK integration, Tables More examples",
     "link": "https://flowbite.com/docs/components/tables/",
     "category": "Table",
     "parent": null
   },
   {
-    "name": "Input Field Input fields, Input Field Input sizes, Input Field Validation, Input Field Input group, Input Field Helper text, Input Field Search input",
+    "name": "Input Field Input fields, Input Field Input sizes, Input Field Validation, Input Field Input group, Input Field Helper text, Input Field Search input, Input Field UI SDK integration",
     "link": "https://flowbite.com/docs/forms/input-field/",
     "category": "Form",
     "parent": null
   },
   {
-    "name": "Search Input Search bar example, Search Input Simple search input, Search Input Location search, Search Input Voice search, Search Input Advanced search input",
+    "name": "Search Input Search bar example, Search Input Simple search input, Search Input Location search, Search Input Voice search, Search Input Advanced search input, Search Input UI SDK integration",
     "link": "https://flowbite.com/docs/forms/search-input/",
     "category": "Form",
     "parent": null
   },
   {
-    "name": "Phone Input Default phone input, Phone Input Phone input country code, Phone Input Floating label input, Phone Input Verification code input, Phone Input Authentication form, Phone Input Advanced phone verification",
+    "name": "Phone Input Default phone input, Phone Input Phone input country code, Phone Input Floating label input, Phone Input Verification code input, Phone Input Authentication form, Phone Input Advanced phone verification, Phone Input UI SDK integration",
     "link": "https://flowbite.com/docs/forms/phone-input/",
     "category": "Form",
     "parent": null
   },
   {
-    "name": "Select Select input example, Select Multiple options, Select Size attribute, Select Underline select, Select Select with dropdown, Select Sizes",
+    "name": "Select Select input example, Select Multiple options, Select Size attribute, Select Underline select, Select Select with dropdown, Select Sizes, Select UI SDK integration",
     "link": "https://flowbite.com/docs/forms/select/",
     "category": "Dropdown",
     "parent": null
   },
   {
-    "name": "Checkbox Checkbox example, Checkbox Checkbox link, Checkbox Helper text, Checkbox Bordered, Checkbox Bordered with description, Checkbox Bordered with icon, Checkbox Checkbox list group, Checkbox Horizontal list group, Checkbox Inline layout, Checkbox Colors, Checkbox Advanced layout",
+    "name": "Checkbox Checkbox example, Checkbox Checkbox link, Checkbox Helper text, Checkbox Bordered, Checkbox Bordered with description, Checkbox Bordered with icon, Checkbox Checkbox list group, Checkbox Horizontal list group, Checkbox Inline layout, Checkbox Colors, Checkbox Advanced layout, Checkbox UI SDK integration",
     "link": "https://flowbite.com/docs/forms/checkbox/",
     "category": "Form",
     "parent": null
   },
   {
-    "name": "Radio Radio example, Radio Radio link, Radio Helper text, Radio Bordered, Radio Radio list group, Radio Horizontal list group, Radio Inline layout, Radio Advanced layout, Radio Advanced layout with icons",
+    "name": "Radio Radio example, Radio Radio link, Radio Helper text, Radio Bordered, Radio Radio list group, Radio Horizontal list group, Radio Inline layout, Radio Advanced layout, Radio Advanced layout with icons, Radio UI SDK integration",
     "link": "https://flowbite.com/docs/forms/radio/",
     "category": "Form",
     "parent": null
   },
   {
-    "name": "Paragraphs Default paragraph, Paragraphs Leading paragraph, Paragraphs First letter, Paragraphs Paragraph link, Paragraphs Paragraph bold, Paragraphs Paragraph underline, Paragraphs Paragraph italic, Paragraphs Layout, Paragraphs Text alignment",
+    "name": "Paragraphs Default paragraph, Paragraphs Leading paragraph, Paragraphs First letter, Paragraphs Paragraph link, Paragraphs Paragraph bold, Paragraphs Paragraph underline, Paragraphs Paragraph italic, Paragraphs Layout, Paragraphs Text alignment, Paragraphs UI SDK integration",
     "link": "https://flowbite.com/docs/typography/paragraphs/",
     "category": "Other",
     "parent": null
   },
   {
-    "name": "Modal Default modal, Modal Static modal, Modal Pop-up modal, Modal Form element, Modal Modal with CRUD, Modal Modal with timeline, Modal Modal with progress bar, Modal Crypto wallet, Modal Sizes, Modal Placement, Modal More examples, Modal JavaScript behaviour",
+    "name": "Modal Default modal, Modal Static modal, Modal Pop-up modal, Modal Form element, Modal Modal with CRUD, Modal Modal with timeline, Modal Modal with progress bar, Modal Crypto wallet, Modal Sizes, Modal Placement, Modal More examples, Modal UI SDK integration, Modal JavaScript behaviour",
     "link": "https://flowbite.com/docs/components/modal/",
     "category": "Modal",
     "parent": null
   },
   {
-    "name": "Typography Getting started, Typography Basic usage, Typography Link colors, Typography Dark mode, Typography Max width, Typography Options, Typography Blog templates",
+    "name": "Typography Getting started, Typography Basic usage, Typography When does design come in handy?, Typography Link colors, Typography Dark mode, Typography When does design come in handy?, Typography Max width, Typography When does design come in handy?, Typography Options, Typography UI SDK integration, Typography Blog templates",
     "link": "https://flowbite.com/docs/components/typography/",
     "category": "Other",
     "parent": null
@@ -27612,7 +27612,7 @@
     "parent": "Form"
   },
   {
-    "name": "Textarea Textarea example, Textarea WYSIWYG Editor, Textarea Comment box, Textarea Chatroom input",
+    "name": "Textarea Textarea example, Textarea WYSIWYG Editor, Textarea Comment box, Textarea Chatroom input, Textarea UI SDK integration",
     "link": "https://flowbite.com/docs/forms/textarea/",
     "category": "Form",
     "parent": null
@@ -27636,7 +27636,7 @@
     "parent": null
   },
   {
-    "name": "Navbar Default navbar, Navbar Navbar with dropdown, Navbar Multi-level dropdown, Navbar Sticky navbar, Navbar Navbar with submenu, Navbar Navbar with search, Navbar Navbar with CTA button, Navbar Language dropdown, Navbar User menu dropdown, Navbar Mega menu navbar, Navbar Solid background, Navbar Hamburger menu, Navbar More examples, Navbar JavaScript behaviour",
+    "name": "Navbar Default navbar, Navbar Navbar with dropdown, Navbar Multi-level dropdown, Navbar Sticky navbar, Navbar Navbar with submenu, Navbar Navbar with search, Navbar Navbar with CTA button, Navbar Language dropdown, Navbar User menu dropdown, Navbar Mega menu navbar, Navbar Solid background, Navbar Hamburger menu, Navbar More examples, Navbar UI SDK integration, Navbar JavaScript behaviour",
     "link": "https://flowbite.com/docs/components/navbar/",
     "category": "Navigation/Header",
     "parent": null
@@ -27648,61 +27648,61 @@
     "parent": "Page"
   },
   {
-    "name": "Skeleton Default skeleton, Skeleton Image placeholder, Skeleton Video placeholder, Skeleton Text placeholder, Skeleton Card placeholder, Skeleton Widget placeholder, Skeleton List placeholder, Skeleton Accessibility",
+    "name": "Skeleton Default skeleton, Skeleton Image placeholder, Skeleton Video placeholder, Skeleton Text placeholder, Skeleton Card placeholder, Skeleton Widget placeholder, Skeleton List placeholder, Skeleton UI SDK integration, Skeleton Accessibility",
     "link": "https://flowbite.com/docs/components/skeleton/",
     "category": "Skeleton",
     "parent": null
   },
   {
-    "name": "Blockquote Default blockquote, Blockquote Solid background, Blockquote Blockquote icon, Blockquote Paragraph context, Blockquote User Review, Blockquote Alignment, Blockquote Sizes",
+    "name": "Blockquote Default blockquote, Blockquote Solid background, Blockquote Blockquote icon, Blockquote Paragraph context, Blockquote User Review, Blockquote Alignment, Blockquote Sizes, Blockquote UI SDK integration",
     "link": "https://flowbite.com/docs/typography/blockquote/",
     "category": "Other",
     "parent": null
   },
   {
-    "name": "Pagination Default pagination, Pagination Pagination with icons, Pagination Previous and next, Pagination Previous and next with icons, Pagination Table data pagination, Pagination Table pagination with icons, Pagination Pagination with dropdown, Pagination Pagination with input, Pagination Input field and button, Pagination Select input and buttons, Pagination Single pagination",
+    "name": "Pagination Default pagination, Pagination Pagination with icons, Pagination Previous and next, Pagination Previous and next with icons, Pagination Table data pagination, Pagination Table pagination with icons, Pagination Pagination with dropdown, Pagination Pagination with input, Pagination Input field and button, Pagination Select input and buttons, Pagination Single pagination, Pagination UI SDK integration",
     "link": "https://flowbite.com/docs/components/pagination/",
     "category": "Pagination",
     "parent": null
   },
   {
-    "name": "Progress Default progress bar, Progress Sizes, Progress With label inside, Progress With label outside, Progress Colors",
+    "name": "Progress Default progress bar, Progress Sizes, Progress With label inside, Progress With label outside, Progress Colors, Progress UI SDK integration",
     "link": "https://flowbite.com/docs/components/progress/",
     "category": "Progress Bar",
     "parent": null
   },
   {
-    "name": "Rating Default rating, Rating Rating with text, Rating Rating count, Rating Star sizes, Rating Advanced rating, Rating Score rating, Rating Review content",
+    "name": "Rating Default rating, Rating Rating with text, Rating Rating count, Rating Star sizes, Rating Advanced rating, Rating Score rating, Rating Review content, Rating UI SDK integration",
     "link": "https://flowbite.com/docs/components/rating/",
     "category": "Other",
     "parent": null
   },
   {
-    "name": "Timeline Default timeline, Timeline Vertical timeline, Timeline Activity log, Timeline Grouped timeline",
+    "name": "Timeline Default timeline, Timeline Vertical timeline, Timeline Activity log, Timeline Grouped timeline, Timeline UI SDK integration",
     "link": "https://flowbite.com/docs/components/timeline/",
     "category": "Timeline",
     "parent": null
   },
   {
-    "name": "Toggle Toggle example, Toggle Double labels, Toggle Toggle with icons, Toggle Colors, Toggle Sizes",
+    "name": "Toggle Toggle example, Toggle Double labels, Toggle Toggle with icons, Toggle Colors, Toggle Sizes, Toggle UI SDK integration",
     "link": "https://flowbite.com/docs/forms/toggle/",
     "category": "Switch",
     "parent": null
   },
   {
-    "name": "Tabs Default tabs, Tabs Tabs with underline, Tabs Tabs with icons, Tabs Vertical tabs, Tabs Full width tabs, Tabs Tabs with icons, Tabs Interactive tabs, Tabs Active tab style, Tabs JavaScript behaviour",
+    "name": "Tabs Default tabs, Tabs Tabs with underline, Tabs Tabs with icons, Tabs Vertical tabs, Tabs Full width tabs, Tabs Tabs with icons, Tabs Interactive tabs, Tabs Active tab style, Tabs UI SDK integration, Tabs JavaScript behaviour",
     "link": "https://flowbite.com/docs/components/tabs/",
     "category": "Tab",
     "parent": null
   },
   {
-    "name": "Tooltips Default tooltip example, Tooltips Tooltip styles, Tooltips Placement, Tooltips Triggering, Tooltips Animation, Tooltips Disable arrow, Tooltips JavaScript behaviour",
+    "name": "Tooltips Default tooltip example, Tooltips Tooltip styles, Tooltips Placement, Tooltips Triggering, Tooltips Animation, Tooltips Disable arrow, Tooltips UI SDK integration, Tooltips JavaScript behaviour",
     "link": "https://flowbite.com/docs/components/tooltips/",
     "category": "Tooltips",
     "parent": null
   },
   {
-    "name": "KBD Default KBD, KBD KBD inside text, KBD Arrow keys, KBD Letter keys, KBD Number keys, KBD Function keys",
+    "name": "KBD Default KBD, KBD KBD inside text, KBD Arrow keys, KBD Letter keys, KBD Number keys, KBD Function keys, KBD UI SDK integration",
     "link": "https://flowbite.com/docs/components/kbd/",
     "category": "Other",
     "parent": null
@@ -27714,43 +27714,43 @@
     "parent": null
   },
   {
-    "name": "Lists Unordered list, Lists Password requirements:, Lists Password requirements:, Lists Password requirements:, Lists Ordered list, Lists Top students:, Lists Description list, Lists List with icons, Lists Advanced layout, Lists Horizontal list",
+    "name": "Lists Unordered list, Lists Password requirements:, Lists Password requirements:, Lists Password requirements:, Lists Ordered list, Lists Top students:, Lists Description list, Lists List with icons, Lists Advanced layout, Lists Horizontal list, Lists UI SDK integration",
     "link": "https://flowbite.com/docs/typography/lists/",
     "category": "List",
     "parent": null
   },
   {
-    "name": "Chat Bubble Default chat bubble, Chat Bubble Voice note message, Chat Bubble File attachment, Chat Bubble Image attachment, Chat Bubble Image gallery, Chat Bubble URL preview sharing, Chat Bubble Outline chat bubble, Chat Bubble Outline voice note, Chat Bubble Outline file attachment, Chat Bubble Outline image attachment, Chat Bubble Outline image gallery, Chat Bubble Outline URL preview sharing, Chat Bubble Clean chat bubble, Chat Bubble Clean voice note, Chat Bubble Clean file attachment, Chat Bubble Clean image attachment, Chat Bubble Clean image gallery, Chat Bubble Clean URL preview sharing",
+    "name": "Chat Bubble Default chat bubble, Chat Bubble Voice note message, Chat Bubble File attachment, Chat Bubble Image attachment, Chat Bubble Image gallery, Chat Bubble URL preview sharing, Chat Bubble Outline chat bubble, Chat Bubble Outline voice note, Chat Bubble Outline file attachment, Chat Bubble Outline image attachment, Chat Bubble Outline image gallery, Chat Bubble Outline URL preview sharing, Chat Bubble Clean chat bubble, Chat Bubble Clean voice note, Chat Bubble Clean file attachment, Chat Bubble Clean image attachment, Chat Bubble Clean image gallery, Chat Bubble Clean URL preview sharing, Chat Bubble UI SDK integration",
     "link": "https://flowbite.com/docs/components/chat-bubble/",
     "category": "Other",
     "parent": null
   },
   {
-    "name": "Video Video player, Video Autoplay, Video Muted, Video Sizes, Video Custom styles",
+    "name": "Video Video player, Video Autoplay, Video Muted, Video Sizes, Video Custom styles, Video UI SDK integration",
     "link": "https://flowbite.com/docs/components/video/",
     "category": "Other",
     "parent": null
   },
   {
-    "name": "Floating Label Floating label example, Floating Label Floating label with icons, Floating Label Validation, Floating Label Sizes, Floating Label Helper text",
+    "name": "Floating Label Floating label example, Floating Label Floating label with icons, Floating Label Validation, Floating Label Sizes, Floating Label Helper text, Floating Label UI SDK integration",
     "link": "https://flowbite.com/docs/forms/floating-label/",
     "category": "Other",
     "parent": null
   },
   {
-    "name": "Text Font size, Text Font weight, Text Text color, Text Letter spacing, Text Text Decoration, Text Font style, Text Line Height, Text Text Align, Text Whitespace, Text Text Decoration Style, Text Opacity",
+    "name": "Text Font size, Text Font weight, Text Text color, Text Letter spacing, Text Text Decoration, Text Font style, Text Line Height, Text Text Align, Text Whitespace, Text Text Decoration Style, Text Opacity, Text UI SDK integration",
     "link": "https://flowbite.com/docs/typography/text/",
     "category": "Other",
     "parent": null
   },
   {
-    "name": "HR Default HR, HR Trimmed, HR Icon HR, HR HR with text, HR HR shape",
+    "name": "HR Default HR, HR Trimmed, HR Icon HR, HR HR with text, HR HR shape, HR UI SDK integration",
     "link": "https://flowbite.com/docs/typography/hr/",
     "category": "Other",
     "parent": null
   },
   {
-    "name": "Charts Getting started, Charts Area chart, Charts Line chart, Charts Column chart, Charts Bar chart, Charts Pie chart, Charts Donut chart, Charts Radial chart, Charts Options, Charts JavaScript behaviour, Charts More examples",
+    "name": "Charts Getting started, Charts Area chart, Charts Line chart, Charts Column chart, Charts Bar chart, Charts Pie chart, Charts Donut chart, Charts Radial chart, Charts Options, Charts UI SDK integration, Charts JavaScript behaviour, Charts More examples",
     "link": "https://flowbite.com/docs/plugins/charts/",
     "category": "Other",
     "parent": null
@@ -28464,7 +28464,7 @@
     "parent": null
   },
   {
-    "name": "Datepicker Getting started, Datepicker Datepicker example, Datepicker Inline datepicker, Datepicker Date range picker, Datepicker Options, Datepicker Timepicker, Datepicker Dark mode, Datepicker JavaScript Behaviour",
+    "name": "Datepicker Getting started, Datepicker Datepicker example, Datepicker Inline datepicker, Datepicker Date range picker, Datepicker Options, Datepicker Timepicker, Datepicker Dark mode, Datepicker UI SDK integration, Datepicker JavaScript Behaviour",
     "link": "https://flowbite.com/docs/components/datepicker/",
     "category": "Date/Time",
     "parent": null
@@ -28476,7 +28476,7 @@
     "parent": null
   },
   {
-    "name": "Datatables New Getting started, Datatables New Default datatable, Datatables New Filtering data, Datatables New Sorting data, Datatables New Export files, Datatables New JavaScript behaviour, Datatables New Options, Datatables New Methods, Datatables New License",
+    "name": "Datatables New Getting started, Datatables New Default datatable, Datatables New Filtering data, Datatables New Sorting data, Datatables New Export files, Datatables New UI SDK integration, Datatables New JavaScript behaviour, Datatables New Options, Datatables New Methods, Datatables New License",
     "link": "https://flowbite.com/docs/plugins/datatables/",
     "category": "Table",
     "parent": null
@@ -28500,7 +28500,7 @@
     "parent": null
   },
   {
-    "name": "WYSIWYG New Getting started, WYSIWYG New Default text editor, WYSIWYG New Text alignment, WYSIWYG New Typography elements, WYSIWYG New Configuring links, WYSIWYG New Using images, WYSIWYG New Adding videos, WYSIWYG New Undo and redo, WYSIWYG New Exporting data, WYSIWYG New Javascript behaviour, WYSIWYG New License",
+    "name": "WYSIWYG New Getting started, WYSIWYG New Default text editor, WYSIWYG New Text alignment, WYSIWYG New Typography elements, WYSIWYG New Configuring links, WYSIWYG New Using images, WYSIWYG New Adding videos, WYSIWYG New Undo and redo, WYSIWYG New Exporting data, WYSIWYG New Javascript behaviour, WYSIWYG New License, WYSIWYG New UI SDK integration",
     "link": "https://flowbite.com/docs/plugins/wysiwyg/",
     "category": "Other",
     "parent": null
@@ -40938,7 +40938,7 @@
     "parent": null
   },
   {
-    "name": "QR Code New Default QR code, QR Code New Share profile with QR",
+    "name": "QR Code New Default QR code, QR Code New Share profile with QR, QR Code New UI SDK integration",
     "link": "https://flowbite.com/docs/components/qr-code/",
     "category": "Other",
     "parent": null
